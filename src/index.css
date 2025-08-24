@@ -2,39 +2,65 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
-All colors MUST be HSL.
-*/
+/* Civic Innovation Platform Design System - Muted Professional Theme */
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    /* Base background and foreground */
+    --background: 210 20% 98%;
+    --foreground: 220 15% 20%;
 
+    /* Card system */
     --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card-foreground: 220 15% 20%;
 
+    /* Popover system */
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover-foreground: 220 15% 20%;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    /* Primary - Muted civic blue */
+    --primary: 212 25% 35%;
+    --primary-foreground: 210 20% 98%;
+    --primary-hover: 212 30% 30%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    /* Secondary - Soft gray-blue */
+    --secondary: 210 15% 92%;
+    --secondary-foreground: 220 15% 20%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    /* Muted elements */
+    --muted: 210 15% 95%;
+    --muted-foreground: 220 10% 50%;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    /* Accent - Muted green for positive actions */
+    --accent: 142 20% 45%;
+    --accent-foreground: 210 20% 98%;
+    --accent-hover: 142 25% 40%;
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    /* Destructive - Muted red */
+    --destructive: 355 30% 50%;
+    --destructive-foreground: 210 20% 98%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    /* Borders and inputs */
+    --border: 214 15% 88%;
+    --input: 214 15% 88%;
+    --ring: 212 25% 35%;
+
+    /* Civic-specific colors */
+    --civic-vote-up: 142 25% 45%;
+    --civic-vote-down: 355 25% 50%;
+    --civic-category: 212 20% 60%;
+    --civic-status: 48 30% 50%;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(212 25% 35%), hsl(210 20% 45%));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(210 15% 97%));
+    --gradient-accent: linear-gradient(135deg, hsl(142 20% 45%), hsl(142 25% 35%));
+
+    /* Shadows */
+    --shadow-sm: 0 1px 3px hsl(220 15% 20% / 0.1);
+    --shadow-md: 0 4px 12px hsl(220 15% 20% / 0.1);
+    --shadow-lg: 0 10px 25px hsl(220 15% 20% / 0.15);
+    --shadow-civic: 0 4px 16px hsl(212 25% 35% / 0.2);
 
     --radius: 0.5rem;
 

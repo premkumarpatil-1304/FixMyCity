@@ -7,60 +7,60 @@
 @layer base {
   :root {
     /* Base background and foreground */
-    --background: 210 20% 98%;
-    --foreground: 220 15% 20%;
+    --background: 220 25% 8%;
+    --foreground: 210 20% 92%;
 
     /* Card system */
-    --card: 0 0% 100%;
-    --card-foreground: 220 15% 20%;
+    --card: 220 20% 12%;
+    --card-foreground: 210 20% 92%;
 
     /* Popover system */
-    --popover: 0 0% 100%;
-    --popover-foreground: 220 15% 20%;
+    --popover: 220 20% 12%;
+    --popover-foreground: 210 20% 92%;
 
-    /* Primary - Muted civic blue */
-    --primary: 212 25% 35%;
+    /* Primary - Darker civic blue */
+    --primary: 212 35% 45%;
     --primary-foreground: 210 20% 98%;
-    --primary-hover: 212 30% 30%;
+    --primary-hover: 212 40% 40%;
 
-    /* Secondary - Soft gray-blue */
-    --secondary: 210 15% 92%;
-    --secondary-foreground: 220 15% 20%;
+    /* Secondary - Darker gray-blue */
+    --secondary: 220 20% 18%;
+    --secondary-foreground: 210 20% 92%;
 
     /* Muted elements */
-    --muted: 210 15% 95%;
-    --muted-foreground: 220 10% 50%;
+    --muted: 220 18% 15%;
+    --muted-foreground: 220 15% 65%;
 
-    /* Accent - Muted green for positive actions */
-    --accent: 142 20% 45%;
+    /* Accent - Darker green for positive actions */
+    --accent: 142 30% 35%;
     --accent-foreground: 210 20% 98%;
-    --accent-hover: 142 25% 40%;
+    --accent-hover: 142 35% 30%;
 
-    /* Destructive - Muted red */
-    --destructive: 355 30% 50%;
+    /* Destructive - Darker red */
+    --destructive: 355 40% 45%;
     --destructive-foreground: 210 20% 98%;
 
     /* Borders and inputs */
-    --border: 214 15% 88%;
-    --input: 214 15% 88%;
-    --ring: 212 25% 35%;
+    --border: 220 18% 25%;
+    --input: 220 18% 25%;
+    --ring: 212 35% 45%;
 
     /* Civic-specific colors */
-    --civic-vote-up: 142 25% 45%;
-    --civic-vote-down: 355 25% 50%;
-    --civic-category: 212 20% 60%;
-    --civic-status: 48 30% 50%;
+    --civic-vote-up: 142 35% 40%;
+    --civic-vote-down: 355 35% 45%;
+    --civic-category: 212 30% 50%;
+    --civic-status: 48 40% 45%;
 
     /* Gradients */
-    --gradient-hero: linear-gradient(135deg, hsl(212 25% 35%), hsl(210 20% 45%));
-    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(210 15% 97%));
-    --gradient-accent: linear-gradient(135deg, hsl(142 20% 45%), hsl(142 25% 35%));
+    --gradient-hero: linear-gradient(135deg, hsl(212 35% 25%), hsl(210 30% 35%));
+    --gradient-card: linear-gradient(145deg, hsl(220 20% 12%), hsl(220 18% 15%));
+    --gradient-accent: linear-gradient(135deg, hsl(142 30% 35%), hsl(142 35% 25%));
 
     /* Shadows */
-    --shadow-sm: 0 1px 3px hsl(220 15% 20% / 0.1);
-    --shadow-md: 0 4px 12px hsl(220 15% 20% / 0.1);
-    --shadow-lg: 0 10px 25px hsl(220 15% 20% / 0.15);
-    --shadow-civic: 0 4px 16px hsl(212 25% 35% / 0.2);
+    --shadow-sm: 0 1px 3px hsl(220 25% 5% / 0.3);
+    --shadow-md: 0 4px 12px hsl(220 25% 5% / 0.3);
+    --shadow-lg: 0 10px 25px hsl(220 25% 5% / 0.4);
+    --shadow-civic: 0 4px 16px hsl(212 35% 25% / 0.4);
 
     --radius: 0.5rem;
 
